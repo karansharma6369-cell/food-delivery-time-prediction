@@ -1,2 +1,17 @@
+
+[project]
+name = "food-delivery-time-prediction"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi==0.165.2",
+    "uvicorn==0.55.0",
+    "pandas==3.1.2",
+    "numpy==2.5.5",
+    "scikit-learn==1.9.1",
+    "scipy==1.18.1",
+    "joblib==1.6.0",
+]
+
 [tool.vercel]
 entrypoint = "backend.main:app"
